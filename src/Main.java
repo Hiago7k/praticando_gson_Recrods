@@ -3,12 +3,12 @@ import com.google.gson.Gson;
 class Main{
     static void main() {
         {
-        Gson  gson = new Gson();
-        Pessoa pessoa = new Pessoa();
-        String json = "teste";
 
-        PessoaRCD pessoaRCD = gson.fromJson(json, PessoaRCD.class);
-        
+        String jsonPessoa = "{\"nome\":\"Rodrigo\",\"idade\":20,\"cidade\":\"Brasília\"}";
+            Gson  gson = new Gson();
+            PessoaRCD pessoaRCD = gson.fromJson(jsonPessoa, PessoaRCD.class);
+
+            System.out.println("Objeto Pessoa: "+ pessoaRCD);
         }
     }
 }

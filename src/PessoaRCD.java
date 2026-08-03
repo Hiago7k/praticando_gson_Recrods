@@ -1,1 +1,1 @@
-public record PessoaRCD(String name, int age) { }
+public record PessoaRCD(String nome, int idade, String cidade) { }
